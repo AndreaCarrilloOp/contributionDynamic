@@ -26,7 +26,6 @@
 </g>
 <g id="calendar">
 <g id="calendar-padding" aria-hidden="true">
-<rect x="723" y="116" width="10" height="10" rx="1" fill="#26352e" data-placeholder="true"/>
 </g>
 <rect x="47" y="38" width="10" height="10" rx="1" fill="#26352e" data-date="2025-11-30" data-level="0">
 <title>2025-11-30: 0 contributions</title>
@@ -1169,8 +1168,12 @@
 <rect x="723" y="90" width="10" height="10" rx="1" fill="#26352e" data-date="2026-12-03" data-level="0">
 <title>2026-12-03: 0 contributions</title>
 </rect>
-<rect x="723" y="103" width="10" height="10" rx="1" fill="#26352e" data-date="2026-12-04" data-level="0">
-<title>2026-12-04: 0 contributions</title>
+<rect x="723" y="103" width="10" height="10" rx="1" fill="#52645d" data-date="2026-12-04" data-level="1">
+<title>2026-12-04: 1 contributions</title>
+<animate attributeName="fill" values="#52645d;#26352e;#52645d" keyTimes="0;0.461611826;1" dur="41.94s" calcMode="discrete" repeatCount="indefinite"/>
+</rect>
+<rect x="723" y="116" width="10" height="10" rx="1" fill="#26352e" data-date="2026-12-05" data-level="0">
+<title>2026-12-05: 0 contributions</title>
 </rect>
 </g>
 <g id="brick-mortar">
@@ -1378,6 +1381,12 @@
 <path d="M710.5 73.5H719.5" fill="none" stroke="#182720" stroke-width=".7" opacity=".55"/>
 <animate attributeName="opacity" values="1;0;1" keyTimes="0;0.526943252;1" dur="41.94s" calcMode="discrete" repeatCount="indefinite"/>
 </g>
+<g data-brick="2026-12-04" opacity="1">
+<path d="M723 106.5H733M723 110H733M728 103V106.5M725.5 106.5V110M730.5 106.5V110M728 110V113" fill="none" stroke="#26372d" stroke-width=".6" opacity=".72"/>
+<path d="M723.6 103.8H732.4" fill="none" stroke="#dce7d5" stroke-width=".7" opacity=".5"/>
+<path d="M723.5 112.5H732.5" fill="none" stroke="#182720" stroke-width=".7" opacity=".55"/>
+<animate attributeName="opacity" values="1;0;1" keyTimes="0;0.461611826;1" dur="41.94s" calcMode="discrete" repeatCount="indefinite"/>
+</g>
 </g>
 <g id="enemy-patrols">
 <g data-actor="enemy" data-enemy="-1-0" data-outcome="withdrawn" data-source="initial" data-spawn="0.000000" transform="translate(390.0 82.0)" opacity="1">
@@ -1571,11 +1580,24 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.461373391;0.461611826;0.466857415;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.461611826;0.466857415;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="15-0" data-outcome="defeated" data-source="2026-11-19" data-spawn="19.880000" transform="translate(689.0 95.0)" opacity="0">
+<g data-actor="enemy" data-enemy="15-0" data-outcome="defeated" data-source="2026-12-04" data-spawn="19.880000" transform="translate(728.0 108.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.474010491;0.475679542;0.494873629;0.495708155;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="689.0 95.0;689.0 95.0;676.0 95.0;676.0 95.0" keyTimes="0;0.487839771;0.492131617;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="728.0 108.0;728.0 108.0;728.0 95.0;728.0 95.0" keyTimes="0;0.487839771;0.492131617;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
 <path d="M-3 -5H3V-4H5V1H4V3H2V5H-2V3H-4V1H-5V-4H-3Z" fill="#e07b72" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
+<path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
+<path d="M-1 2H1V3H-1Z" fill="#41323c"/>
+</g></g>
+<circle data-enemy-impact="true" cx="728.0" cy="95.0" r="2" fill="none" stroke="#fff0b5" stroke-width="1.1" opacity="0">
+<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.495469719;0.495708155;0.500953743;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animate attributeName="r" values="2;2;7;7" keyTimes="0;0.495708155;0.500953743;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+</circle>
+<g data-actor="enemy" data-enemy="15-1" data-outcome="defeated" data-source="2026-11-19" data-spawn="20.240000" transform="translate(689.0 95.0)" opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.482594182;0.484263233;0.494873629;0.495708155;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="689.0 95.0;689.0 95.0;676.0 95.0;676.0 95.0" keyTimes="0;0.487839771;0.492131617;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<g shape-rendering="crispEdges">
+<path d="M-2 -5H2V-3H4V-2H5V3H3V5H1V3H-1V5H-3V3H-5V-2H-4V-3H-2Z" fill="#d7ae66" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1584,11 +1606,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.495469719;0.495708155;0.500953743;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.495708155;0.500953743;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="16-1" data-outcome="defeated" data-source="2026-11-18" data-spawn="21.310000" transform="translate(702.0 82.0)" opacity="0">
+<g data-actor="enemy" data-enemy="16-2" data-outcome="defeated" data-source="2026-11-18" data-spawn="21.310000" transform="translate(702.0 82.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.508106819;0.50977587;0.526108727;0.526943252;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="702.0 82.0;702.0 82.0;689.0 82.0;689.0 82.0" keyTimes="0;0.519074869;0.523366714;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-2 -5H2V-3H4V-2H5V3H3V5H1V3H-1V5H-3V3H-5V-2H-4V-3H-2Z" fill="#d7ae66" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-4 -4H-2V-5H2V-4H4V-1H5V3H3V4H-3V3H-5V-1H-4Z" fill="#b596ce" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1597,11 +1619,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.526704816;0.526943252;0.532188841;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.526943252;0.532188841;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="17-2" data-outcome="defeated" data-source="2026-11-24" data-spawn="22.620000" transform="translate(715.0 69.0)" opacity="0">
+<g data-actor="enemy" data-enemy="17-0" data-outcome="defeated" data-source="2026-11-24" data-spawn="22.620000" transform="translate(715.0 69.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.539341917;0.541010968;0.560205055;0.56103958;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="715.0 69.0;715.0 69.0;728.0 69.0;728.0 82.0;728.0 82.0" keyTimes="0;0.548879351;0.553171197;0.557463042;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-4 -4H-2V-5H2V-4H4V-1H5V3H3V4H-3V3H-5V-1H-4Z" fill="#b596ce" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-3 -5H3V-4H5V1H4V3H2V5H-2V3H-4V1H-5V-4H-3Z" fill="#e07b72" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1610,11 +1632,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.560801144;0.56103958;0.566285169;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.56103958;0.566285169;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="18-0" data-outcome="defeated" data-source="2026-11-04" data-spawn="24.050000" transform="translate(676.0 82.0)" opacity="0">
+<g data-actor="enemy" data-enemy="18-1" data-outcome="defeated" data-source="2026-11-04" data-spawn="24.050000" transform="translate(676.0 82.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.573438245;0.575107296;0.591440153;0.592274678;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="676.0 82.0;676.0 82.0;689.0 82.0;702.0 82.0;702.0 69.0;702.0 69.0" keyTimes="0;0.575822604;0.580114449;0.584406295;0.58869814;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-3 -5H3V-4H5V1H4V3H2V5H-2V3H-4V1H-5V-4H-3Z" fill="#e07b72" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-2 -5H2V-3H4V-2H5V3H3V5H1V3H-1V5H-3V3H-5V-2H-4V-3H-2Z" fill="#d7ae66" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1623,11 +1645,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.592036242;0.592274678;0.597520267;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.592274678;0.597520267;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="19-1" data-outcome="defeated" data-source="2026-11-23" data-spawn="25.360000" transform="translate(715.0 56.0)" opacity="0">
+<g data-actor="enemy" data-enemy="19-2" data-outcome="defeated" data-source="2026-11-23" data-spawn="25.360000" transform="translate(715.0 56.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.604673343;0.606342394;0.625536481;0.626371006;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="715.0 56.0;715.0 56.0;728.0 56.0;728.0 69.0;728.0 69.0" keyTimes="0;0.614210777;0.618502623;0.622794468;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-2 -5H2V-3H4V-2H5V3H3V5H1V3H-1V5H-3V3H-5V-2H-4V-3H-2Z" fill="#d7ae66" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-4 -4H-2V-5H2V-4H4V-1H5V3H3V4H-3V3H-5V-1H-4Z" fill="#b596ce" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1636,11 +1658,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.62613257;0.626371006;0.631616595;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.626371006;0.631616595;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="20-2" data-outcome="defeated" data-source="2026-11-16" data-spawn="26.790000" transform="translate(702.0 56.0)" opacity="0">
+<g data-actor="enemy" data-enemy="20-0" data-outcome="defeated" data-source="2026-11-16" data-spawn="26.790000" transform="translate(702.0 56.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.638769671;0.640438722;0.656771578;0.657606104;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="702.0 56.0;702.0 56.0;689.0 56.0;689.0 56.0" keyTimes="0;0.649737721;0.654029566;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-4 -4H-2V-5H2V-4H4V-1H5V3H3V4H-3V3H-5V-1H-4Z" fill="#b596ce" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-3 -5H3V-4H5V1H4V3H2V5H-2V3H-4V1H-5V-4H-3Z" fill="#e07b72" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1649,11 +1671,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.657367668;0.657606104;0.662851693;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.657606104;0.662851693;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="21-0" data-outcome="defeated" data-source="2026-11-22" data-spawn="28.100000" transform="translate(715.0 43.0)" opacity="0">
+<g data-actor="enemy" data-enemy="21-1" data-outcome="defeated" data-source="2026-11-22" data-spawn="28.100000" transform="translate(715.0 43.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.670004769;0.67167382;0.733547926;0.734382451;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="715.0 43.0;715.0 43.0;715.0 56.0;702.0 56.0;689.0 56.0;676.0 56.0;676.0 56.0" keyTimes="0;0.713638531;0.717930377;0.722222222;0.726514068;0.730805913;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-3 -5H3V-4H5V1H4V3H2V5H-2V3H-4V1H-5V-4H-3Z" fill="#e07b72" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-2 -5H2V-3H4V-2H5V3H3V5H1V3H-1V5H-3V3H-5V-2H-4V-3H-2Z" fill="#d7ae66" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1662,20 +1684,20 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.734144015;0.734382451;0.73962804;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.734382451;0.73962804;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="22-1" data-outcome="withdrawn" data-source="2026-10-26" data-spawn="29.770000" transform="translate(663.0 43.0)" opacity="0">
+<g data-actor="enemy" data-enemy="22-2" data-outcome="withdrawn" data-source="2026-10-26" data-spawn="29.770000" transform="translate(663.0 43.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.709823557;0.711492608;0.998688603;0.999523128;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="663.0 43.0;663.0 43.0;663.0 56.0;663.0 43.0;676.0 43.0;689.0 43.0;689.0 56.0;689.0 69.0;676.0 69.0;663.0 69.0;650.0 69.0;637.0 69.0;637.0 82.0;624.0 82.0;624.0 95.0;611.0 95.0;598.0 95.0;585.0 95.0;585.0 108.0;572.0 108.0;559.0 108.0;559.0 95.0;559.0 82.0;559.0 69.0;546.0 69.0;533.0 69.0;520.0 69.0;507.0 69.0;494.0 69.0;481.0 69.0;481.0 56.0;494.0 56.0;494.0 43.0;507.0 43.0;494.0 43.0;481.0 43.0;468.0 43.0;468.0 56.0;455.0 56.0;442.0 56.0;442.0 69.0;442.0 82.0;429.0 82.0;416.0 82.0;416.0 95.0;429.0 95.0;442.0 95.0;442.0 108.0;429.0 108.0;416.0 108.0;403.0 108.0;390.0 108.0;390.0 108.0" keyTimes="0;0.709823557;0.715546018;0.721268479;0.726990939;0.7327134;0.738435861;0.744158321;0.749880782;0.755603243;0.761325703;0.767048164;0.772770625;0.778493085;0.784215546;0.789938007;0.795660467;0.801382928;0.807105389;0.812827849;0.81855031;0.824272771;0.829995231;0.835717692;0.841440153;0.847162613;0.852885074;0.858607535;0.864329995;0.870052456;0.875774917;0.881497377;0.887219838;0.892942299;0.898664759;0.90438722;0.91010968;0.915832141;0.921554602;0.927277062;0.932999523;0.938721984;0.944444444;0.950166905;0.955889366;0.961611826;0.967334287;0.973056748;0.978779208;0.984501669;0.99022413;0.99594659;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-2 -5H2V-3H4V-2H5V3H3V5H1V3H-1V5H-3V3H-5V-2H-4V-3H-2Z" fill="#d7ae66" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-4 -4H-2V-5H2V-4H4V-1H5V3H3V4H-3V3H-5V-1H-4Z" fill="#b596ce" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
 </g></g>
-<g data-actor="enemy" data-enemy="23-2" data-outcome="defeated" data-source="2026-10-18" data-spawn="31.320000" transform="translate(650.0 43.0)" opacity="0">
+<g data-actor="enemy" data-enemy="23-0" data-outcome="defeated" data-source="2026-10-18" data-spawn="31.320000" transform="translate(650.0 43.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.746781116;0.748450167;0.773366714;0.77420124;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="650.0 43.0;650.0 43.0;650.0 56.0;637.0 56.0;637.0 56.0" keyTimes="0;0.762041011;0.766332856;0.770624702;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-4 -4H-2V-5H2V-4H4V-1H5V3H3V4H-3V3H-5V-1H-4Z" fill="#b596ce" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-3 -5H3V-4H5V1H4V3H2V5H-2V3H-4V1H-5V-4H-3Z" fill="#e07b72" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1684,11 +1706,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.773962804;0.77420124;0.779446829;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.77420124;0.779446829;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="24-0" data-outcome="defeated" data-source="2026-09-27" data-spawn="32.990000" transform="translate(611.0 43.0)" opacity="0">
+<g data-actor="enemy" data-enemy="24-1" data-outcome="defeated" data-source="2026-09-27" data-spawn="32.990000" transform="translate(611.0 43.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.786599905;0.788268956;0.844420601;0.845255126;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="611.0 43.0;611.0 43.0;611.0 56.0;598.0 56.0;598.0 56.0" keyTimes="0;0.833094897;0.837386743;0.841678588;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-3 -5H3V-4H5V1H4V3H2V5H-2V3H-4V1H-5V-4H-3Z" fill="#e07b72" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-2 -5H2V-3H4V-2H5V3H3V5H1V3H-1V5H-3V3H-5V-2H-4V-3H-2Z" fill="#d7ae66" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1697,11 +1719,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.845016691;0.845255126;0.850500715;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.845255126;0.850500715;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="26-1" data-outcome="defeated" data-source="2026-09-06" data-spawn="35.970000" transform="translate(572.0 43.0)" opacity="0">
+<g data-actor="enemy" data-enemy="26-2" data-outcome="defeated" data-source="2026-09-06" data-spawn="35.970000" transform="translate(572.0 43.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.857653791;0.859322842;0.88710062;0.887935145;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="572.0 43.0;572.0 43.0;572.0 56.0;559.0 56.0;546.0 56.0;546.0 56.0" keyTimes="0;0.871483071;0.875774917;0.880066762;0.884358608;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-2 -5H2V-3H4V-2H5V3H3V5H1V3H-1V5H-3V3H-5V-2H-4V-3H-2Z" fill="#d7ae66" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-4 -4H-2V-5H2V-4H4V-1H5V3H3V4H-3V3H-5V-1H-4Z" fill="#b596ce" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1710,11 +1732,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.88769671;0.887935145;0.893180734;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.887935145;0.893180734;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="27-2" data-outcome="defeated" data-source="2026-08-09" data-spawn="37.760000" transform="translate(520.0 43.0)" opacity="0">
+<g data-actor="enemy" data-enemy="27-0" data-outcome="defeated" data-source="2026-08-09" data-spawn="37.760000" transform="translate(520.0 43.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.90033381;0.902002861;0.924058178;0.924892704;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="520.0 43.0;520.0 43.0;520.0 56.0;507.0 56.0;494.0 56.0;481.0 56.0;481.0 56.0" keyTimes="0;0.904148784;0.908440629;0.912732475;0.91702432;0.921316166;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-4 -4H-2V-5H2V-4H4V-1H5V3H3V4H-3V3H-5V-1H-4Z" fill="#b596ce" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-3 -5H3V-4H5V1H4V3H2V5H-2V3H-4V1H-5V-4H-3Z" fill="#e07b72" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1723,11 +1745,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.924654268;0.924892704;0.930138293;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.924892704;0.930138293;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="28-0" data-outcome="defeated" data-source="2026-07-14" data-spawn="39.310000" transform="translate(468.0 56.0)" opacity="0">
+<g data-actor="enemy" data-enemy="28-1" data-outcome="defeated" data-source="2026-07-14" data-spawn="39.310000" transform="translate(468.0 56.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.937291369;0.93896042;0.958154506;0.958989032;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="468.0 56.0;468.0 56.0;455.0 56.0;442.0 56.0;442.0 69.0;442.0 82.0;442.0 82.0" keyTimes="0;0.938245112;0.942536958;0.946828803;0.951120649;0.955412494;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-3 -5H3V-4H5V1H4V3H2V5H-2V3H-4V1H-5V-4H-3Z" fill="#e07b72" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-2 -5H2V-3H4V-2H5V3H3V5H1V3H-1V5H-3V3H-5V-2H-4V-3H-2Z" fill="#d7ae66" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -1736,11 +1758,11 @@
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.958750596;0.958989032;0.964234621;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="r" values="2;2;7;7" keyTimes="0;0.958989032;0.964234621;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 </circle>
-<g data-actor="enemy" data-enemy="29-1" data-outcome="withdrawn" data-source="2026-07-07" data-spawn="40.740000" transform="translate(455.0 69.0)" opacity="0">
+<g data-actor="enemy" data-enemy="29-2" data-outcome="withdrawn" data-source="2026-07-07" data-spawn="40.740000" transform="translate(455.0 69.0)" opacity="0">
 <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.971387697;0.973056748;0.998688603;0.999523128;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animateTransform attributeName="transform" type="translate" values="455.0 69.0;455.0 69.0;442.0 69.0;429.0 69.0;416.0 69.0;403.0 69.0;403.0 69.0" keyTimes="0;0.971387697;0.977110157;0.982832618;0.988555079;0.994277539;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <g shape-rendering="crispEdges">
-<path d="M-2 -5H2V-3H4V-2H5V3H3V5H1V3H-1V5H-3V3H-5V-2H-4V-3H-2Z" fill="#d7ae66" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
+<path d="M-4 -4H-2V-5H2V-4H4V-1H5V3H3V4H-3V3H-5V-1H-4Z" fill="#b596ce" stroke="#41323c" stroke-width=".65" stroke-linejoin="round"/>
 <path d="M-3 -2H-1V1H-3ZM1 -2H3V1H1Z" fill="#fff5dc"/>
 <path d="M-2 -1H-1V1H-2ZM2 -1H3V1H2Z" fill="#16252c"/>
 <path d="M-1 2H1V3H-1Z" fill="#41323c"/>
@@ -2536,6 +2558,26 @@
 <rect x="698.5" y="88.5" width="7" height="13" rx="1" fill="#e38846" opacity=".9"/>
 <path d="M702.0 88.5V101.5" stroke="#fff0b5" stroke-width="2.4"/>
 </g>
+<rect x="727.0" y="107.0" width="2" height="2" fill="#52645d" opacity="0">
+<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.461611826;0.46256557;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animate attributeName="x" values="727.0;727.0;721.0;721.0" keyTimes="0;0.461611826;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animate attributeName="y" values="107.0;107.0;100.0;100.0" keyTimes="0;0.461611826;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+</rect>
+<rect x="727.0" y="107.0" width="2" height="2" fill="#52645d" opacity="0">
+<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.461611826;0.46256557;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animate attributeName="x" values="727.0;727.0;735.0;735.0" keyTimes="0;0.461611826;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animate attributeName="y" values="107.0;107.0;101.0;101.0" keyTimes="0;0.461611826;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+</rect>
+<rect x="727.0" y="107.0" width="2" height="2" fill="#52645d" opacity="0">
+<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.461611826;0.46256557;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animate attributeName="x" values="727.0;727.0;722.0;722.0" keyTimes="0;0.461611826;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animate attributeName="y" values="107.0;107.0;115.0;115.0" keyTimes="0;0.461611826;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+</rect>
+<rect x="727.0" y="107.0" width="2" height="2" fill="#52645d" opacity="0">
+<animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.461611826;0.46256557;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animate attributeName="x" values="727.0;727.0;734.0;734.0" keyTimes="0;0.461611826;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+<animate attributeName="y" values="107.0;107.0;116.0;116.0" keyTimes="0;0.461611826;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
+</rect>
 <rect x="701.0" y="94.0" width="2" height="2" fill="#52645d" opacity="0">
 <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.461611826;0.46256557;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
 <animate attributeName="x" values="701.0;701.0;695.0;695.0" keyTimes="0;0.461611826;0.471626133;1" dur="41.94s" calcMode="linear" repeatCount="indefinite"/>
