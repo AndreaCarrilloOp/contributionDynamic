@@ -25,7 +25,6 @@
 </g>
 <g id="calendar">
 <g id="calendar-padding" aria-hidden="true">
-<rect x="723" y="116" width="10" height="10" rx="2" fill="#161b22" data-placeholder="true"/>
 </g>
 <rect x="47" y="38" width="10" height="10" rx="2" fill="#161b22" data-date="2025-12-07">
 <title>2025-12-07: 0 contributions</title>
@@ -1174,6 +1173,9 @@
 <rect x="723" y="103" width="10" height="10" rx="2" fill="#0e4429" data-date="2026-12-11">
 <title>2026-12-11: 1 contributions</title>
 <animate attributeName="fill" values="#0e4429;#161b22;#0e4429;#0e4429" keyTimes="0;0.84543179;0.969086358;1" dur="21.026316s" calcMode="discrete" repeatCount="indefinite"/>
+</rect>
+<rect x="723" y="116" width="10" height="10" rx="2" fill="#161b22" data-date="2026-12-12">
+<title>2026-12-12: 0 contributions</title>
 </rect>
 </g>
 <g id="paper-birds">
