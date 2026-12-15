@@ -25,8 +25,6 @@
 </g>
 <g id="calendar">
 <g id="calendar-padding" aria-hidden="true">
-<rect x="723" y="51" width="10" height="10" rx="1" fill="#101010" data-placeholder="true"/>
-<rect x="723" y="64" width="10" height="10" rx="1" fill="#101010" data-placeholder="true"/>
 <rect x="723" y="77" width="10" height="10" rx="1" fill="#101010" data-placeholder="true"/>
 <rect x="723" y="90" width="10" height="10" rx="1" fill="#101010" data-placeholder="true"/>
 <rect x="723" y="103" width="10" height="10" rx="1" fill="#101010" data-placeholder="true"/>
@@ -1165,6 +1163,12 @@
 <rect x="723" y="38" width="10" height="10" rx="1" fill="#99501e" data-date="2026-12-13" data-level="1">
 <title>2026-12-13: 1 contributions</title>
 <animate attributeName="fill" values="#99501e;#101010;#99501e" keyTimes="0;0.878466205;1" dur="61.546667s" calcMode="discrete" repeatCount="indefinite"/>
+</rect>
+<rect x="723" y="51" width="10" height="10" rx="1" fill="#101010" data-date="2026-12-14" data-level="0">
+<title>2026-12-14: 0 contributions</title>
+</rect>
+<rect x="723" y="64" width="10" height="10" rx="1" fill="#101010" data-date="2026-12-15" data-level="0">
+<title>2026-12-15: 0 contributions</title>
 </rect>
 </g>
 <g id="brick-detail">
